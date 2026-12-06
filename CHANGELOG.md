@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.3] - 2026-12-06
+
+### Changed
+
+- Package only runtime files (`lib/`, `CHANGELOG.md`, `LICENSE.txt`, `README.md`) in the gem. ([#184](https://github.com/winebarrel/faraday_middleware-aws-sigv4/pull/184))
+
 ## [1.0.2] - 2026-10-28
 
 ### Added
@@ -114,6 +120,7 @@
 
 - Initial release.
 
+[1.0.3]: https://github.com/winebarrel/faraday_middleware-aws-sigv4/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/winebarrel/faraday_middleware-aws-sigv4/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/winebarrel/faraday_middleware-aws-sigv4/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/winebarrel/faraday_middleware-aws-sigv4/compare/v0.6.1...v1.0.0
